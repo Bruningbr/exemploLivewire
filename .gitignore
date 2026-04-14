@@ -1,3 +1,6 @@
+/laravel
+/database/*.sqlite
+/database/*.sqlite-journal
 /.phpunit.cache
 /node_modules
 /public/build
